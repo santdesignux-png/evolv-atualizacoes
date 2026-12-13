@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "notes": "Nova aba Treinos livres (cardio com km, calorias e pace; futebol, futevôlei, tênis e luta). Botão Comprar na lista de compras (iFood, Uber Eats, Daki, Rappi) e opção de copiar ou enviar a lista. Barra de menu na largura toda. Novo slogan: Seja sua melhor versão.",
-  "apk": "EVOLV-2.1.0.apk",
-  "size": 3006073
+  "version": "2.2.0",
+  "notes": "Barra de menu flutuante de novo, agora quase na largura toda, com o app passando por trás. Novo Treino Abdominal fixo (prancha, curl-up, prancha lateral, bicicleta, elevação de pernas e perdigueiro) para qualquer dia da semana, com orientações em Treinos > Orientações.",
+  "apk": "EVOLV-2.2.0.apk",
+  "size": 3007545
 }
