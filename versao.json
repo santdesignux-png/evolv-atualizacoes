@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1",
-  "notes": "Barra de menu agora vazada: o app aparece por trás dela, sem a faixa cinza no rodapé.",
-  "apk": "EVOLV-2.0.1.apk",
-  "size": 2973149
+  "version": "2.1.0",
+  "notes": "Nova aba Treinos livres (cardio com km, calorias e pace; futebol, futevôlei, tênis e luta). Botão Comprar na lista de compras (iFood, Uber Eats, Daki, Rappi) e opção de copiar ou enviar a lista. Barra de menu na largura toda. Novo slogan: Seja sua melhor versão.",
+  "apk": "EVOLV-2.1.0.apk",
+  "size": 3006073
 }
